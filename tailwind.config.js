@@ -2,10 +2,10 @@
 module.exports = {
   darkMode: ["class"],
   content: [
-    './pages/**/*.{js,jsx}',
-    './components/**/*.{js,jsx}',
-    './app/**/*.{js,jsx}',
-    './src/**/*.{js,jsx}',
+    "./pages/**/*.{js,jsx}",
+    "./components/**/*.{js,jsx}",
+    "./app/**/*.{js,jsx}",
+    "./src/**/*.{js,jsx}",
   ],
   prefix: "",
   theme: {
@@ -17,12 +17,13 @@ module.exports = {
       },
     },
     extend: {
-        backgroundImage: {
-        'gradient-light': 'linear-gradient(to right, #f3e7e9, #e3eeff)',
-        'gradient-dark': 'linear-gradient(to right, #1c162e, #131e3b)',
-        'gradient-green': 'linear-gradient(to right, #11998e, #38ef7d)',
-        'gradient-glow': 'linear-gradient(to right, #6D28D9, #2563EB)',
-        'chat-gradient-dark': 'linear-gradient(180deg, #1E1B4B 0%, #0F172A 100%)',
+      backgroundImage: {
+        "gradient-light": "linear-gradient(to right, #f2eadc, #e9efe2)",
+        "gradient-dark": "linear-gradient(to right, #2a1f17, #1d1d17)",
+        "gradient-green": "linear-gradient(to right, #8b5e3b, #5f7a4b)",
+        "gradient-glow": "linear-gradient(to right, #8b5e3b, #5f7a4b)",
+        "chat-gradient-dark":
+          "linear-gradient(180deg, #2a1f17 0%, #1d1d17 100%)",
       },
 
       colors: {
@@ -69,28 +70,29 @@ module.exports = {
         "accordion-down": {
           from: { height: "0" },
           to: { height: "var(--radix-accordion-content-height)" },
-          "fade-in-up": {
-            '0%': { opacity: '0', transform: 'translateY(10px)' },
-            '100%': { opacity: '1', transform: 'translateY(0)' },
-            blob: {
-            "0%": { transform: "translate(0px, 0px) scale(1)" },
-            "33%": { transform: "translate(30px, -50px) scale(1.1)" },
-            "66%": { transform: "translate(-20px, 20px) scale(0.9)" },
-            "100%": { transform: "translate(0px, 0px) scale(1)" },
-            },
-          }
         },
         "accordion-up": {
           from: { height: "var(--radix-accordion-content-height)" },
           to: { height: "0" },
+        },
+        "fade-in-up": {
+          "0%": { opacity: "0", transform: "translateY(10px)" },
+          "100%": { opacity: "1", transform: "translateY(0)" },
+        },
+        blob: {
+          "0%": { transform: "translate(0px, 0px) scale(1)" },
+          "33%": { transform: "translate(30px, -50px) scale(1.1)" },
+          "66%": { transform: "translate(-20px, 20px) scale(0.9)" },
+          "100%": { transform: "translate(0px, 0px) scale(1)" },
         },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
         "fade-in-up": "fade-in-up 0.5s ease-out forwards",
+        blob: "blob 7s infinite",
       },
     },
   },
   plugins: [require("tailwindcss-animate")],
-}
+};
