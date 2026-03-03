@@ -1,4 +1,4 @@
-# 🤖 AI Persona Chat
+# AI Persona Chat
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fyour-username%2Fai-persona-chat)
 
@@ -6,24 +6,25 @@
 
 ---
 
-An advanced, secure, and feature-rich AI chat application built with Next.js and the Vercel AI SDK. This project allows users to interact with distinct AI personalities, each powered by detailed, custom-engineered prompts for an authentic conversational experience.
+An AI chat application built with Next.js and the Vercel AI SDK. The project supports a scalable persona catalog, persona-specific prompts, and a focused chat experience for celebrity and tech personalities.
 
-## ✨ Features
+## Features
 
-- **Scalable Persona Registry**: Personas are now managed through structured files under `content/personas`, making it easy to add many public-figure or tech personas.
+- **Scalable Persona Registry**: Personas are managed through structured files under `content/personas`.
+- **Multi-Persona Catalog**: Includes 9 personas across tech and celebrity categories.
 - **Prompt Composition Layer**: A shared prompt builder combines base instructions, style rules, and curated examples per persona.
 - **Secure API Key Management**:
   - **Server Key**: A default "Free API Key" is protected on the server-side and never exposed to the client.
   - **User Key**: An option for users to securely use their own API key, which is stored exclusively in their browser's `localStorage`.
 - **Consistent Response Pipeline**: AI responses are generated through a unified server-side route with persona-aware prompt assembly.
-- **Modern UI/UX**: A clean, responsive, and aesthetically pleasing interface built with Tailwind CSS and shadcn/ui.
+- **Modern UI/UX**: Responsive interface with improved chat layout, persona cards, and filtering.
 - **Light & Dark Modes**: A theme toggle for user preference.
 - **Built with Next.js 15**: Leverages the latest features of the Next.js App Router for a fast and powerful full-stack application.
 - **Deployable on Vercel**: Ready for easy, secure deployment.
 
 ---
 
-## 🧩 Persona Architecture
+## Persona Architecture
 
 The app uses a file-based persona model for maintainability and scale:
 
@@ -44,7 +45,7 @@ This keeps all persona onboarding explicit, reviewable, and version-controlled.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Framework**: [Next.js](https://nextjs.org/) (App Router)
 - **Language**: JavaScript
@@ -56,7 +57,7 @@ This keeps all persona onboarding explicit, reviewable, and version-controlled.
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 Follow these instructions to set up and run the project locally on your machine.
 
@@ -98,7 +99,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser to see the a
 
 ---
 
-## ☁️ Deployment
+## Deployment
 
 This application is optimized for deployment on **Vercel**.
 
@@ -110,7 +111,7 @@ Vercel will automatically build and deploy your application, providing you with 
 
 ---
 
-## 🛡️ Security Model
+## Security Model
 
 This project is designed with a dual API key model while keeping generation calls in a secure server-side path today:
 
